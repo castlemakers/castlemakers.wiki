@@ -1,1 +1,10 @@
 Welcome to the castlemakers wiki!
+
+# Voccell DLS
+## Materials
+**Foamboard** - (from Dollar Tree), Initial Settings were Low 25%, High 25%, Stepper 100mm/sec. Did not cut through at some points, try 30% power level next time.
+
+**Felt** - each piece different, try using fast speed low power. 10% power level might be a good starting point.
+* Unfocused if you are just marking it.
+* Can wet felt also (saw this in a reddit)
+
