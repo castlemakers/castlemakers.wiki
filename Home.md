@@ -8,3 +8,4 @@ Welcome to the castlemakers wiki!
 * Unfocused if you are just marking it.
 * Can wet felt also (saw this in a reddit)
 
+**Acrylic** - (polyacrylate) goes by multiple trade names including Plexiglass
