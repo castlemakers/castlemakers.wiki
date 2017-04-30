@@ -12,3 +12,9 @@ Welcome to the castlemakers wiki!
 
 **Acrylic** - (polyacrylate) goes by multiple trade names including Plexiglass
 
+**Laminate (Formica)** - Still learning w/ this material. Try 25% power, 40% speed (<200 mHz), 600 dpi for engraving. Soot could be an issue.
+
+
+
+
+
